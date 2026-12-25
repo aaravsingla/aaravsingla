@@ -9,7 +9,7 @@ Find me on [LinkedIn](https://www.linkedin.com/in/aarav-singla-687456284/) or em
 ## Selected work
 
 <a href="https://github.com/aaravsingla/Real-time-voice-computer-use-agent-for-macOS"><img src="assets/blinker.svg" width="412" alt="Blinker: voice control for macOS. Median time to the correct click is 270 ms, against 3,701 ms for a screenshot loop."></a>
-<a href="https://github.com/aaravsingla/Honors_project_monsoons_2026"><img src="assets/safe-navigation.svg" width="412" alt="Safe navigation: collisions fall from 42% to 0.2% when a safety layer is added to a camera-only policy."></a>
+<a href="https://github.com/aaravsingla/Honors_project_monsoons_2026"><img src="assets/safe-navigation.svg" width="412" alt="Safe navigation: collisions fall from 42% to 0.2% when a safety layer is added to a camera-only policy. The best policy with the safety layer reaches 96.5% success."></a>
 <a href="https://github.com/aaravsingla/Development-of-Advantage-Based-RL-Algorithms"><img src="assets/rl-from-scratch.svg" width="412" alt="RL from scratch: PPO, DDPG and TD3 over about 320 runs. Final return on Hopper is 1,515 for DDPG, 2,719 for PPO and 3,212 for TD3."></a>
 <a href="https://github.com/aaravsingla/streamguard"><img src="assets/streamguard.svg" width="412" alt="StreamGuard: precision after drift is 39% for a static model and 90% with automatic retraining."></a>
 
