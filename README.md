@@ -4,6 +4,8 @@
 
 I build agents that see, decide and act, then measure where they fail. I'm at IIIT Hyderabad, where my research covers imitation learning, visual navigation and safe control.
 
+Find me on [LinkedIn](https://www.linkedin.com/in/aarav-singla-687456284/) or email [aaravjee1076@gmail.com](mailto:aaravjee1076@gmail.com).
+
 ## Selected work
 
 <a href="https://github.com/aaravsingla/Real-time-voice-computer-use-agent-for-macOS"><img src="assets/blinker.svg" width="412" alt="Blinker: voice control for macOS. Median time to the correct click is 270 ms, against 3,701 ms for a screenshot loop."></a>
