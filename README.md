@@ -13,6 +13,10 @@ I build agents that see, decide and act, then measure where they fail. I'm at II
 
 ## More projects
 
+**LLM agents**
+- [Synapse](https://github.com/aaravsingla/synapse): a delivery-operations agent built for GrabHack, with 28 simulated tools and a policy check that sends risky cases to a human
+- [KIRAN](https://github.com/aaravsingla/KIRAN-Video-Call-Based-Loan-Origination-Intelligent-Onboarding-Platform): loan onboarding over a video call, in Hindi and English
+
 **Reinforcement learning and control**
 - [Safe RL from human preferences](https://github.com/aaravsingla/Implementing-Safety-Constrained-HRL): the safety budget held, and the write-up shows what it cost in task performance
 - [Quadrotor control in ROS 2](https://github.com/aaravsingla/quadrotor_control_ros2): fifth-order trajectories through four waypoints, in simulation
@@ -26,9 +30,9 @@ I build agents that see, decide and act, then measure where they fail. I'm at II
 - [SentinelWeights](https://github.com/aaravsingla/-Malware-Backdoor-Detection-in-Neural-Networks-GE-HealthCare-): scans model files for hidden payloads, unsafe pickles and backdoors
 - [Dense 3D reconstruction](https://github.com/aaravsingla/Dense-3D-Reconstruction-Using-Stereo-Image-Rectification-and-Depth-Estimation): depth from a pair of stereo images
 - [Player re-identification](https://github.com/aaravsingla/-Player-Re-Identification-in-a-Single-Video-Feed-using-YOLOv11-DeepSORT): YOLOv11 and DeepSORT on sports video
+- [Damage Inspector](https://github.com/aaravsingla/insurance-fraud-ecosystem): YOLO finds vehicle damage, then Gemini checks the photo for tampering and estimates the repair cost
 
 **Products and hackathons**
 - [Sthiti](https://github.com/aaravsingla/Sthiti-Every-machine-in-the-right-energy-state): energy control for small factories, with 10 of 10 safety properties proved
 - [ScanVault](https://github.com/aaravsingla/ScanVault-a-site-scan-management-API): site scans in 3D with pinned notes, on ASP.NET Core and Azure
 - [Stadium Surge](https://github.com/aaravsingla/Stadium-Surge-Simulation-Airtel-): a 3D replay of a mobile network under 100,000 fans, built with a team
-- [KIRAN](https://github.com/aaravsingla/KIRAN-Video-Call-Based-Loan-Origination-Intelligent-Onboarding-Platform): loan onboarding over a video call, in Hindi and English
