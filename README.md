@@ -13,7 +13,9 @@ I build agents that see, decide and act, then measure where they fail. I'm at II
 
 ## More projects
 
-**LLM agents**
+**LLM projects**
+- [Local RAG Assistant](https://github.com/aaravsingla/local-rag-assistant): offline document Q&A with LangChain and Llama 3.1, where every factual sentence is checked against its sources
+- [Adaptive Inference](https://github.com/aaravsingla/adaptive-inference-slm): stops sampling once answers agree, using 39% fewer tokens than fixed voting with no loss of accuracy
 - [Synapse](https://github.com/aaravsingla/synapse): a delivery-operations agent built for GrabHack, with 28 simulated tools and a policy check that sends risky cases to a human
 - [KIRAN](https://github.com/aaravsingla/KIRAN-Video-Call-Based-Loan-Origination-Intelligent-Onboarding-Platform): loan onboarding over a video call, in Hindi and English
 
